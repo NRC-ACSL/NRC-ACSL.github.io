@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-11-29T19:10:49.680Z
+# Last generated: 2026-12-01T00:01:12.939Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -180,7 +180,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 120
+  citations: 122
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -358,7 +358,7 @@
   year: 2022
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:4TOpqqG69KYC"
-  citations: 73
+  citations: 74
 
 - id: classification-and-analysis-of-adversarial-machine-learning--2022
   title: "Classification and analysis of adversarial machine learning attacks in iot: a label flipping attack case study"
@@ -457,7 +457,7 @@
   year: 2019
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:5nxA0vEk-isC"
-  citations: 37
+  citations: 38
 
 - id: an-adaptive-dataset-for-the-evaluation-of-android-malware-de-2018
   title: "An adaptive dataset for the evaluation of android malware detection techniques"
