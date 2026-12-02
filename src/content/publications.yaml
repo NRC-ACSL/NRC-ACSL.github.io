@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-01T00:01:12.939Z
+# Last generated: 2026-12-02T08:53:34.737Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -86,7 +86,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:ZHo1McVdvXMC"
-  citations: 7
+  citations: 8
 
 - id: cagaid-context-aware-gait-anomaly-based-intrusion-detection-2025
   title: "CAGAID: Context-Aware Gait Anomaly-Based Intrusion Detection"
@@ -137,7 +137,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:70eg2SAEIzsC"
-  citations: 123
+  citations: 124
 
 - id: dynamic-decision-support-framework-for-smart-home-security-2025
   title: "Dynamic Decision Support Framework for Smart Home Security"
@@ -180,7 +180,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 122
+  citations: 121
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -198,7 +198,7 @@
   year: 2024
   type: Preprint
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:k_IJM867U9cC"
-  citations: 68
+  citations: 69
 
 - id: ciciov2024-advancing-realistic-ids-approaches-against-dos-an-2024
   title: "CICIoV2024: Advancing realistic IDS approaches against DoS and spoofing attack in IoV CAN bus"
@@ -242,7 +242,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:TFP_iSt0sucC"
-  citations: 64
+  citations: 63
 
 - id: pulse-to-pair-heartbeat-based-authentication-of-iot-devices--2024
   title: "Pulse-to-Pair: Heartbeat-based Authentication of IoT Devices for Elderly Care"
@@ -385,7 +385,7 @@
   year: 2022
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:qxL8FJ1GzNcC"
-  citations: 57
+  citations: 58
 
 - id: a-feature-exploration-approach-for-iot-attack-type-classific-2021
   title: "A feature exploration approach for IoT attack type classification"
