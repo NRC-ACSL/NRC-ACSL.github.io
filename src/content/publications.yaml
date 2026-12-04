@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-03T13:18:33.123Z
+# Last generated: 2026-12-04T19:41:35.409Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -137,7 +137,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:70eg2SAEIzsC"
-  citations: 124
+  citations: 127
 
 - id: dynamic-decision-support-framework-for-smart-home-security-2025
   title: "Dynamic Decision Support Framework for Smart Home Security"
@@ -180,7 +180,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 121
+  citations: 123
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -198,7 +198,7 @@
   year: 2024
   type: Preprint
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:k_IJM867U9cC"
-  citations: 69
+  citations: 70
 
 - id: ciciov2024-advancing-realistic-ids-approaches-against-dos-an-2024
   title: "CICIoV2024: Advancing realistic IDS approaches against DoS and spoofing attack in IoV CAN bus"
@@ -259,7 +259,7 @@
   year: 2024
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:RGFaLdJalmkC"
-  citations: 12
+  citations: 13
 
 - id: sam-foreseeing-inference-time-false-data-injection-attacks-o-2024
   title: "SAM: Foreseeing Inference-Time False Data Injection Attacks on ML-enabled Medical Devices"
@@ -295,7 +295,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 340
+  citations: 342
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
