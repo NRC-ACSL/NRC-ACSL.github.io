@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-04T19:41:35.409Z
+# Last generated: 2026-12-05T19:13:12.366Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -68,7 +68,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:M3NEmzRMIkIC"
-  citations: 100
+  citations: 101
 
 - id: an-exploratory-study-on-domain-knowledge-infusion-in-deep-le-2025
   title: "An exploratory study on domain knowledge infusion in deep learning for automated threat defense: S. Khanzadeh et al."
@@ -180,7 +180,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 123
+  citations: 125
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -198,7 +198,7 @@
   year: 2024
   type: Preprint
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:k_IJM867U9cC"
-  citations: 70
+  citations: 71
 
 - id: ciciov2024-advancing-realistic-ids-approaches-against-dos-an-2024
   title: "CICIoV2024: Advancing realistic IDS approaches against DoS and spoofing attack in IoV CAN bus"
@@ -207,7 +207,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:isC4tDSrTZIC"
-  citations: 248
+  citations: 252
 
 - id: cloudapt-a-benchmark-dataset-to-evaluate-apt-countermeasures-2024
   title: "Cloudapt: a benchmark dataset to evaluate apt countermeasures in cloud environments"
@@ -242,7 +242,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:TFP_iSt0sucC"
-  citations: 63
+  citations: 65
 
 - id: pulse-to-pair-heartbeat-based-authentication-of-iot-devices--2024
   title: "Pulse-to-Pair: Heartbeat-based Authentication of IoT Devices for Elderly Care"
@@ -295,7 +295,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 342
+  citations: 346
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
@@ -331,7 +331,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:dhFuZR0502QC"
-  citations: 101
+  citations: 102
 
 - id: logshield-a-transformer-based-apt-detection-system-leveragin-2023
   title: "Logshield: A transformer-based apt detection system leveraging self-attention"
@@ -358,7 +358,7 @@
   year: 2022
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:4TOpqqG69KYC"
-  citations: 74
+  citations: 75
 
 - id: classification-and-analysis-of-adversarial-machine-learning--2022
   title: "Classification and analysis of adversarial machine learning attacks in iot: a label flipping attack case study"
@@ -421,7 +421,7 @@
   year: 2021
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:Zph67rFs4hoC"
-  citations: 94
+  citations: 95
 
 - id: verification-based-scheme-to-restrict-iot-attacks-2021
   title: "Verification based scheme to restrict iot attacks"
