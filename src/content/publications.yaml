@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-13T02:47:50.126Z
+# Last generated: 2026-12-14T02:26:23.999Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -86,7 +86,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:ZHo1McVdvXMC"
-  citations: 7
+  citations: 8
 
 - id: cagaid-context-aware-gait-anomaly-based-intrusion-detection-2025
   title: "CAGAID: Context-Aware Gait Anomaly-Based Intrusion Detection"
@@ -137,7 +137,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:70eg2SAEIzsC"
-  citations: 128
+  citations: 129
 
 - id: dynamic-decision-support-framework-for-smart-home-security-2025
   title: "Dynamic Decision Support Framework for Smart Home Security"
@@ -242,7 +242,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:TFP_iSt0sucC"
-  citations: 65
+  citations: 64
 
 - id: pulse-to-pair-heartbeat-based-authentication-of-iot-devices--2024
   title: "Pulse-to-Pair: Heartbeat-based Authentication of IoT Devices for Elderly Care"
@@ -295,7 +295,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 348
+  citations: 352
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
@@ -421,7 +421,7 @@
   year: 2021
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:Zph67rFs4hoC"
-  citations: 95
+  citations: 96
 
 - id: verification-based-scheme-to-restrict-iot-attacks-2021
   title: "Verification based scheme to restrict iot attacks"
@@ -529,7 +529,7 @@
   year: 2016
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:9yKSN-GCB0IC"
-  citations: 40
+  citations: 41
 
 - id: sam-a-secure-anti-malware-framework-for-the-smartphone-opera-2016
   title: "SAM: a secure anti-malware framework for the smartphone operating systems"
