@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-16T20:14:50.469Z
+# Last generated: 2026-12-17T17:11:27.809Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -68,7 +68,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:M3NEmzRMIkIC"
-  citations: 105
+  citations: 106
 
 - id: an-exploratory-study-on-domain-knowledge-infusion-in-deep-le-2025
   title: "An exploratory study on domain knowledge infusion in deep learning for automated threat defense: S. Khanzadeh et al."
@@ -180,7 +180,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 132
+  citations: 133
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -313,7 +313,7 @@
   year: 2023
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:7PzlFSSx8tAC"
-  citations: 29
+  citations: 30
 
 - id: internet-of-things-iot-security-dataset-evolution-challenges-2023
   title: "Internet of Things (IoT) security dataset evolution: Challenges and future directions"
@@ -484,7 +484,7 @@
   year: 2018
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:EUQCXRtRnyEC"
-  citations: 15
+  citations: 16
 
 - id: spydroid-a-framework-for-employing-multiple-real-time-malwar-2018
   title: "SpyDroid: A framework for employing multiple real-time malware detectors on Android"
