@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-20T16:04:54.200Z
+# Last generated: 2026-12-21T20:11:21.785Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -68,7 +68,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:M3NEmzRMIkIC"
-  citations: 108
+  citations: 109
 
 - id: an-exploratory-study-on-domain-knowledge-infusion-in-deep-le-2025
   title: "An exploratory study on domain knowledge infusion in deep learning for automated threat defense: S. Khanzadeh et al."
@@ -137,7 +137,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:70eg2SAEIzsC"
-  citations: 129
+  citations: 132
 
 - id: dynamic-decision-support-framework-for-smart-home-security-2025
   title: "Dynamic Decision Support Framework for Smart Home Security"
@@ -180,7 +180,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 135
+  citations: 138
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -207,7 +207,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:isC4tDSrTZIC"
-  citations: 255
+  citations: 257
 
 - id: cloudapt-a-benchmark-dataset-to-evaluate-apt-countermeasures-2024
   title: "Cloudapt: a benchmark dataset to evaluate apt countermeasures in cloud environments"
@@ -295,7 +295,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 354
+  citations: 356
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
@@ -304,7 +304,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:L8Ckcad2t8MC"
-  citations: 48
+  citations: 49
 
 - id: imagefed-practical-privacy-preserving-intrusion-detection-sy-2023
   title: "ImageFed: Practical privacy preserving intrusion detection system for in-vehicle CAN bus protocol"
@@ -322,7 +322,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:QIV2ME_5wuYC"
-  citations: 249
+  citations: 250
 
 - id: iot-malware-an-attribute-based-taxonomy-detection-mechanisms-2023
   title: "IoT malware: An attribute-based taxonomy, detection mechanisms and challenges"
@@ -358,7 +358,7 @@
   year: 2022
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:4TOpqqG69KYC"
-  citations: 75
+  citations: 77
 
 - id: classification-and-analysis-of-adversarial-machine-learning--2022
   title: "Classification and analysis of adversarial machine learning attacks in iot: a label flipping attack case study"
