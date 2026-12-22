@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-21T20:11:21.785Z
+# Last generated: 2026-12-22T17:57:08.153Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -27,6 +27,14 @@
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:b0M2c_1WBrUC"
 
+- id: cyberfusionbench-evaluating-cross-task-robustness-of-small-l-2026
+  title: "CyberFusionBench: Evaluating Cross-Task Robustness of Small Language Models for Cyber Automation"
+  authors: ["R Mahbub", "S Iqbal", "ECP Neto", "S Buffett", "A Taylor"]
+  venue: "2026 Cyber Awareness and Research Symposium (CARS), 1-9, 2026"
+  year: 2026
+  type: Conference
+  link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:1sJd4Hv_s6UC"
+
 - id: domain-knowledge-management-for-automated-threat-defense-met-2026
   title: "Domain Knowledge Management for Automated Threat Defense: Methods, Challenges, and Opportunities"
   authors: ["MM Islam", "ECP Neto", "S Iqbal", "S Buffett", "M Sultana", "A Taylor"]
@@ -43,6 +51,14 @@
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:abG-DnoFyZgC"
   citations: 3
+
+- id: reliable-cyber-agents-with-efficient-language-models-through-2026
+  title: "Reliable Cyber Agents with Efficient Language Models through Operational State Tracking"
+  authors: ["S Tausif", "S Lohrasbi", "ECP Neto", "S Iqbal"]
+  venue: "2026 Cyber Awareness and Research Symposium (CARS), 1-9, 2026"
+  year: 2026
+  type: Conference
+  link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:P5F9QuxV20EC"
 
 - id: roast-risk-aware-outlier-exposure-for-adversarial-selective--2026
   title: "ROAST: Risk-aware Outlier-exposure for Adversarial Selective Training of Anomaly Detectors Against Evasion Attacks"
@@ -180,7 +196,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 138
+  citations: 143
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -207,7 +223,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:isC4tDSrTZIC"
-  citations: 257
+  citations: 258
 
 - id: cloudapt-a-benchmark-dataset-to-evaluate-apt-countermeasures-2024
   title: "Cloudapt: a benchmark dataset to evaluate apt countermeasures in cloud environments"
@@ -242,7 +258,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:TFP_iSt0sucC"
-  citations: 65
+  citations: 67
 
 - id: pulse-to-pair-heartbeat-based-authentication-of-iot-devices--2024
   title: "Pulse-to-Pair: Heartbeat-based Authentication of IoT Devices for Elderly Care"
@@ -295,7 +311,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 356
+  citations: 358
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
@@ -340,7 +356,7 @@
   year: 2023
   type: Preprint
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:-f6ydRqryjwC"
-  citations: 13
+  citations: 14
 
 - id: risk-assessment-in-smart-aging-care-systems-an-elderly-cente-2023
   title: "Risk assessment in smart aging care systems: an elderly-centered perspective"
@@ -421,7 +437,7 @@
   year: 2021
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:Zph67rFs4hoC"
-  citations: 97
+  citations: 98
 
 - id: verification-based-scheme-to-restrict-iot-attacks-2021
   title: "Verification based scheme to restrict iot attacks"
@@ -448,7 +464,7 @@
   year: 2019
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:8k81kl-MbHgC"
-  citations: 57
+  citations: 58
 
 - id: towards-a-security-architecture-for-protecting-connected-veh-2019
   title: "Towards a Security Architecture for Protecting Connected Vehicles from Malware"
