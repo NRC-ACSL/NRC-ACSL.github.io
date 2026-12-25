@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-24T17:40:38.073Z
+# Last generated: 2026-12-25T17:39:52.914Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -196,7 +196,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 143
+  citations: 146
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -214,7 +214,7 @@
   year: 2024
   type: Preprint
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:k_IJM867U9cC"
-  citations: 72
+  citations: 73
 
 - id: ciciov2024-advancing-realistic-ids-approaches-against-dos-an-2024
   title: "CICIoV2024: Advancing realistic IDS approaches against DoS and spoofing attack in IoV CAN bus"
@@ -223,7 +223,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:isC4tDSrTZIC"
-  citations: 258
+  citations: 261
 
 - id: cloudapt-a-benchmark-dataset-to-evaluate-apt-countermeasures-2024
   title: "Cloudapt: a benchmark dataset to evaluate apt countermeasures in cloud environments"
@@ -258,7 +258,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:TFP_iSt0sucC"
-  citations: 67
+  citations: 68
 
 - id: pulse-to-pair-heartbeat-based-authentication-of-iot-devices--2024
   title: "Pulse-to-Pair: Heartbeat-based Authentication of IoT Devices for Elderly Care"
@@ -311,7 +311,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 359
+  citations: 362
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
@@ -338,7 +338,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:QIV2ME_5wuYC"
-  citations: 250
+  citations: 251
 
 - id: iot-malware-an-attribute-based-taxonomy-detection-mechanisms-2023
   title: "IoT malware: An attribute-based taxonomy, detection mechanisms and challenges"
@@ -374,7 +374,7 @@
   year: 2022
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:4TOpqqG69KYC"
-  citations: 77
+  citations: 78
 
 - id: classification-and-analysis-of-adversarial-machine-learning--2022
   title: "Classification and analysis of adversarial machine learning attacks in iot: a label flipping attack case study"
@@ -437,7 +437,7 @@
   year: 2021
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:Zph67rFs4hoC"
-  citations: 98
+  citations: 99
 
 - id: verification-based-scheme-to-restrict-iot-attacks-2021
   title: "Verification based scheme to restrict iot attacks"
@@ -500,7 +500,7 @@
   year: 2018
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:EUQCXRtRnyEC"
-  citations: 15
+  citations: 16
 
 - id: spydroid-a-framework-for-employing-multiple-real-time-malwar-2018
   title: "SpyDroid: A framework for employing multiple real-time malware detectors on Android"
