@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-25T17:39:52.914Z
+# Last generated: 2026-12-26T16:49:39.500Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -153,7 +153,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:70eg2SAEIzsC"
-  citations: 132
+  citations: 135
 
 - id: dynamic-decision-support-framework-for-smart-home-security-2025
   title: "Dynamic Decision Support Framework for Smart Home Security"
@@ -207,6 +207,14 @@
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:blknAaTinKkC"
   citations: 3
 
+- id: caracterizacao-genomica-de-puccinia-triticina-usando-tecnolo-2024
+  title: "Caracterização genômica de Puccinia triticina usando tecnologia de marcadores moleculares"
+  authors: ["M Usman", "M Habib", "M Sathish", "S Iqbal", "J Altaf", "Z Ahmad", "AI Khan", "..."]
+  venue: "Brazilian Journal of Biology 84, e249472, 2024"
+  year: 2024
+  type: Journal
+  link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:nb7KW1ujOQ8C"
+
 - id: cicapt-iiot-a-provenance-based-apt-attack-dataset-for-iiot-e-2024
   title: "CICAPT-IIOT: A provenance-based APT attack dataset for IIoT environment"
   authors: ["E Ghiasvand", "S Ray", "S Iqbal", "S Dadkhah", "AA Ghorbani"]
@@ -223,7 +231,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:isC4tDSrTZIC"
-  citations: 261
+  citations: 262
 
 - id: cloudapt-a-benchmark-dataset-to-evaluate-apt-countermeasures-2024
   title: "Cloudapt: a benchmark dataset to evaluate apt countermeasures in cloud environments"
@@ -311,7 +319,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 362
+  citations: 363
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
@@ -384,6 +392,15 @@
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:mVmsd5A6BfQC"
   citations: 14
+
+- id: genomic-characterization-of-puccinia-triticina-using-molecul-2022
+  title: "Genomic characterization of Puccinia triticina using molecular marker technology"
+  authors: ["M Usman", "M Habib", "M Sathish", "S Iqbal", "J Altaf", "Z Ahmad", "A Ur Rehman", "..."]
+  venue: "Brazilian Journal of Biology 84, e249472, 2022"
+  year: 2022
+  type: Journal
+  link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:KxtntwgDAa4C"
+  citations: 1
 
 - id: label-noise-detection-in-iot-security-based-on-decision-tree-2022
   title: "Label noise detection in IoT security based on decision tree and active learning"
