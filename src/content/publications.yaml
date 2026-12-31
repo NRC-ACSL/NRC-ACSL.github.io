@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-30T23:22:07.269Z
+# Last generated: 2026-12-31T18:37:49.553Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -102,7 +102,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:ZHo1McVdvXMC"
-  citations: 9
+  citations: 10
 
 - id: cagaid-context-aware-gait-anomaly-based-intrusion-detection-2025
   title: "CAGAID: Context-Aware Gait Anomaly-Based Intrusion Detection"
@@ -364,7 +364,7 @@
   year: 2023
   type: Preprint
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:-f6ydRqryjwC"
-  citations: 14
+  citations: 15
 
 - id: risk-assessment-in-smart-aging-care-systems-an-elderly-cente-2023
   title: "Risk assessment in smart aging care systems: an elderly-centered perspective"
