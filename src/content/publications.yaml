@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2026-12-31T18:37:49.553Z
+# Last generated: 2027-01-01T18:49:53.831Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -231,7 +231,7 @@
   year: 2024
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:isC4tDSrTZIC"
-  citations: 262
+  citations: 265
 
 - id: cloudapt-a-benchmark-dataset-to-evaluate-apt-countermeasures-2024
   title: "Cloudapt: a benchmark dataset to evaluate apt countermeasures in cloud environments"
@@ -319,7 +319,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 364
+  citations: 365
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
