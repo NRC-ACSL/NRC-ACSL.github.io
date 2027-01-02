@@ -1,6 +1,6 @@
 # AUTO-GENERATED from Google Scholar via scripts/fetch-publications.mjs
 # Do not edit by hand — changes are overwritten on the next refresh.
-# Last generated: 2027-01-01T18:49:53.831Z
+# Last generated: 2027-01-02T17:22:23.675Z
 
 - id: automated-threat-defense-a-comprehensive-survey-on-red-and-b-2026
   title: "Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques: EC Pinto Neto et al."
@@ -67,6 +67,7 @@
   year: 2026
   type: Preprint
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:yD5IFk8b50cC"
+  citations: 1
 
 - id: samd-a-tool-for-identifying-false-data-injection-scenarios-i-2026
   title: "SAMD: A Tool for Identifying False Data Injection Scenarios in AI/ML-enabled Medical Devices"
@@ -84,7 +85,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:M3NEmzRMIkIC"
-  citations: 110
+  citations: 111
 
 - id: an-exploratory-study-on-domain-knowledge-infusion-in-deep-le-2025
   title: "An exploratory study on domain knowledge infusion in deep learning for automated threat defense: S. Khanzadeh et al."
@@ -153,7 +154,7 @@
   year: 2025
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:70eg2SAEIzsC"
-  citations: 136
+  citations: 139
 
 - id: dynamic-decision-support-framework-for-smart-home-security-2025
   title: "Dynamic Decision Support Framework for Smart Home Security"
@@ -179,6 +180,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:lSLTfruPkqcC"
+  citations: 1
 
 - id: lidit-low-latency-intrusion-detection-in-iomt-devices-using--2025
   title: "LIDIT: Low-latency intrusion detection in IoMT devices using TinyML"
@@ -196,7 +198,7 @@
   year: 2025
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:GnPB-g6toBAC"
-  citations: 150
+  citations: 153
 
 - id: building-secure-software-for-smart-aging-care-systems-an-agi-2024
   title: "Building secure software for smart aging care systems: An agile approach"
@@ -301,7 +303,7 @@
   year: 2024
   type: Conference
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:mB3voiENLucC"
-  citations: 26
+  citations: 27
 
 - id: systems-theoretic-and-data-driven-security-analysis-in-ml-en-2024
   title: "Systems-theoretic and data-driven security analysis in ml-enabled medical devices"
@@ -319,7 +321,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:hFOr9nPyWt4C"
-  citations: 365
+  citations: 367
 
 - id: beyond-smart-homes-an-in-depth-analysis-of-smart-aging-care--2023
   title: "Beyond smart homes: An in-depth analysis of smart aging care system security"
@@ -355,7 +357,7 @@
   year: 2023
   type: Journal
   link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXS5b4sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cXS5b4sAAAAJ:dhFuZR0502QC"
-  citations: 102
+  citations: 103
 
 - id: logshield-a-transformer-based-apt-detection-system-leveragin-2023
   title: "Logshield: A transformer-based apt detection system leveraging self-attention"
